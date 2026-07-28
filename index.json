@@ -1,13 +1,27 @@
 {
-  "nodos": [
+  "nodes": [
     {
-      "titulo": "Internet",
-      "temas": [
+      "id": "frontend-internet",
+      "title": "¿Qué es Internet?",
+      "icon": "public",
+      "color": "mint",
+      "status": "completed",
+      "topics": [
         {
-          "titulo": "1. ¿Qué es Internet?",
-          "archivo": "frontend/internet/que-es-internet-y-http.md"
+          "id": "internet-1",
+          "title": "1. ¿Qué es Internet?",
+          "file": "frontend/internet/que-es-internet-y-http.md",
+          "completed": false
         }
       ]
+    },
+    {
+      "id": "frontend-html",
+      "title": "HTML Semántico",
+      "icon": "html",
+      "color": "pastelBlue",
+      "status": "active",
+      "topics": []
     }
   ]
 }
