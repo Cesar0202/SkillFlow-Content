@@ -1,0 +1,13 @@
+{
+  "nodos": [
+    {
+      "titulo": "Internet",
+      "temas": [
+        {
+          "titulo": "1. ¿Qué es Internet?",
+          "archivo": "frontend/internet/que-es-internet-y-http.md"
+        }
+      ]
+    }
+  ]
+}
